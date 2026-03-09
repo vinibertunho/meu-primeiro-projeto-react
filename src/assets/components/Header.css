@@ -1,0 +1,38 @@
+
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #282c34;
+  color: white;
+  text-align: center;
+}
+
+nav {
+  background-color: #20232a;
+  padding: 15px 0;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+}
+
+nav li {
+  color: #61dafb;
+  font-family: sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+nav li:hover {
+  color: white;
+}

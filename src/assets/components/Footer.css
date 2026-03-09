@@ -1,0 +1,22 @@
+/* Footer.css */
+footer {
+  background-color: #20232a; 
+  color: #abb2bf;           
+  text-align: center;
+  margin-top: 50px;     
+  border-top: 3px solid #61dafb; 
+  width: 100%;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+
+footer p:hover {
+  color: #ffffff;
+  transition: 0.3s ease;
+}
